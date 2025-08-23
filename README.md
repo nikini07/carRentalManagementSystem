@@ -52,8 +52,9 @@ Persistent storage is maintained using plain text files where each record is ser
 
 #### Cars File – `cars.txt`
 Format:  C001,Toyota,Allion,Sedan,2020,5,45.00,1
-
 #### Customers File – `customers.txt`
 Format:  CustomerID,Name,ContactInfo
-
 Example:  CU001,John Doe,0771234567
+#### Bookings File – `bookings.txt`
+Format:  BookingID,CarID,CustomerID,StartDate,EndDate
+Example:  B001,C001,CU001,10-04-2025,14-04-2025
