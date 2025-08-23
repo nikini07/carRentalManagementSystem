@@ -51,4 +51,11 @@ The system provides functionalities for both **administrators** and **customers*
 Persistent storage is maintained using plain text files where each record is serialized on a separate line. These are loaded at startup and updated after every modification.
 
 #### Cars File – `cars.txt`
-Format:  
+Format:  C001,Toyota,Allion,Sedan,2020,5,45.00,1
+         C002,Honda,Civic,Sedan,2019,5,50.00,0
+
+#### Customers File – `customers.txt`
+Format:  CustomerID,Name,ContactInfo
+
+Example:  CU001,John Doe,0771234567
+          CU002,Jane Smith,0719876543
