@@ -58,3 +58,7 @@ Example:  CU001,John Doe,0771234567
 #### Bookings File – `bookings.txt`
 Format:  BookingID,CarID,CustomerID,StartDate,EndDate
 Example:  B001,C001,CU001,10-04-2025,14-04-2025
+
+## Project Structure
+<img width="452" height="229" alt="image" src="https://github.com/user-attachments/assets/ac2bb9cf-6257-4827-b1dd-29503a2576ac" />
+<img width="461" height="365" alt="image" src="https://github.com/user-attachments/assets/c70fdf6d-4df4-4096-a163-87603aad3905" />
