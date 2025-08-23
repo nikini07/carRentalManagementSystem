@@ -21,3 +21,14 @@ The system provides functionalities for both **administrators** and **customers*
 - Update or delete bookings  
 - Car availability automatically updates when bookings are added/deleted  
 
+#### 2. Customer Functionalities
+- View available cars  
+- Book a car by providing car ID, customer ID, and rental dates  
+- View previous bookings (filtered by customer ID)  
+
+#### 3. Booking System
+- Each booking includes: Booking ID, Car ID, Customer ID, Start Date, End Date  
+- Bookings update car availability to **not available**  
+- Deleting a booking resets car availability to **available**  
+- Booking records are editable (change car, customer, or dates)  
+
