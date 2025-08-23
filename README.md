@@ -46,7 +46,7 @@ The system provides functionalities for both **administrators** and **customers*
 
 ---
 
-## 🛠️ Design and Implementation
+## Design and Implementation
 ### File Structure
 Persistent storage is maintained using plain text files where each record is serialized on a separate line. These are loaded at startup and updated after every modification.
 
@@ -62,3 +62,15 @@ Example:  B001,C001,CU001,10-04-2025,14-04-2025
 ## Project Structure
 <img width="452" height="229" alt="image" src="https://github.com/user-attachments/assets/ac2bb9cf-6257-4827-b1dd-29503a2576ac" />
 <img width="461" height="365" alt="image" src="https://github.com/user-attachments/assets/c70fdf6d-4df4-4096-a163-87603aad3905" />
+
+## Future Enhancements
+- GUI version
+- Database support instead of text files
+-	Enhanced error handling and input validation
+
+---
+
+## Author
+
+This project was submitted as part of coursework
+BSc (Hons) Computer Science
