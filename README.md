@@ -32,3 +32,23 @@ The system provides functionalities for both **administrators** and **customers*
 - Deleting a booking resets car availability to **available**  
 - Booking records are editable (change car, customer, or dates)  
 
+#### 4. File Handling
+- Data stored in plain text files:  
+  - `cars.txt`  
+  - `customers.txt`  
+  - `bookings.txt`  
+- Custom `serialize()` and `deserialize()` methods  
+- Data written back immediately after any change  
+
+#### 5. Data Structures
+- Uses **vectors** for Car, Customer, and Booking collections  
+- Classes with encapsulated member variables and getters/setters  
+
+---
+
+## 🛠️ Design and Implementation
+### File Structure
+Persistent storage is maintained using plain text files where each record is serialized on a separate line. These are loaded at startup and updated after every modification.
+
+#### Cars File – `cars.txt`
+Format:  
