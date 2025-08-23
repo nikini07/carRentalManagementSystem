@@ -8,3 +8,16 @@ The system provides functionalities for both **administrators** and **customers*
 
 ---
 
+## System Specification
+### Core Features
+#### 1. Admin Functionalities
+- View all cars in the system  
+- Add new cars (ID, brand, model, type, year, capacity, rate per day, availability)  
+- Update or delete existing car records  
+- View all registered customers  
+- Add new customers  
+- Update or delete customer records  
+- View all bookings in the system  
+- Update or delete bookings  
+- Car availability automatically updates when bookings are added/deleted  
+
